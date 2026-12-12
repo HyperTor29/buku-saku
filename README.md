@@ -17,7 +17,7 @@ This project has been extended with "Kantong Freelance" - a financial management
 
 ### Tech Stack
 
-- **Frontend**: Next.js 14 dengan App Router
+- **Frontend**: Next.js 15 dengan App Router
 - **Backend**: Supabase (Database, Authentication, Storage)
 - **Styling**: Tailwind CSS dengan shadcn/ui components
 - **Deployment**: Vercel
@@ -32,7 +32,7 @@ This project has been extended with "Kantong Freelance" - a financial management
 
 1. Clone repository
 2. Install dependencies: `npm install`
-3. Salin `.env.local.example` ke `.env.local` dan isi dengan kredensial:
+3. Salin `.env.example` ke `.env.local` dan isi dengan kredensial:
    - Clerk keys
    - Supabase URL dan anon key
 4. Jalankan development server: `npm run dev`
